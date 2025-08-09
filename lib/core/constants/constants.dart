@@ -1,0 +1,1 @@
+const String baseUrl = 'https://api.paypointapp.africa/api';
